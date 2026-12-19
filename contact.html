@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | My Portfolio</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header id="topbar"></header>
+
+<div class="layout">
+  <aside id="leftbar"></aside>
+
+  <main class="feed">
+    <section class="card page-title">
+      <h2>Contact</h2>
+      <p>Find me and the important places around my area.</p>
+    </section>
+
+    <!-- Contact info -->
+    <article class="card">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>Contact info · Public</small></div></div>
+      <div class="post-b">
+        <div class="info-row"><span class="ic">📧</span><span><b>Email:</b> lumanasjoanah369@gmail.com</span></div>
+        <div class="info-row"><span class="ic">📱</span><span><b>Phone:</b> 09568543427</span></div>
+        <div class="info-row"><span class="ic">📍</span><span><b>Address:</b> Alae, Manolo Fortich, Bukidnon</span></div>
+      </div>
+    </article>
+
+    <!-- Map -->
+    <article class="card" style="overflow:hidden">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>checked in · Manolo Fortich, Bukidnon</small></div></div>
+      <div id="map"></div>
+      <div class="post-h" style="padding-bottom:4px"><b>📌 Places around me — click one to see it on the map</b></div>
+      <div class="place-list" id="placeList"></div>
+    </article>
+  </main>
+
+  <aside id="rightbar"></aside>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>
