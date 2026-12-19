@@ -3,20 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Welcome | My Portfolio</title>
+<title>Home | My Portfolio</title>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <div class="welcome">
-    <div>
-      <h1>Welcome to <span>My Portfolio</span></h1>
-      <p>A showcase of my activities in Sir Cliff's class, my projects, and the places that matter to me.</p>
-      <div class="row">
-        <a class="btn" href="home.html">About Me</a>
-        <a class="btn ghost" href="portfolio.html">View Portfolio</a>
-        <a class="btn ghost" href="contact.html">Contact</a>
+
+<header id="topbar"></header>
+
+<div class="layout">
+  <aside id="leftbar"></aside>
+
+  <main class="feed">
+
+    <!-- Profile header -->
+    <section class="card profile">
+      <div class="cover"></div>
+      <div class="p-row">
+        <!-- To use your photo: put it in /images and replace the initials with <img src="images/me.jpg" alt="My photo"> -->
+        <div class="av js-ini">YN</div>
+        <div>
+          <h1 class="js-name">Joanah R. Lumanas</h1>
+          <p>Student • Developer • Dreamer</p>
+        </div>
+        <div class="p-btns">
+          <a class="btn" href="portfolio.html">View Portfolio</a>
+          <a class="btn ghost" href="contact.html">Message</a>
+        </div>
       </div>
-    </div>
-  </div>
+    </section>
+
+    <!-- About -->
+    <article class="card" id="about">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>About me · Public</small></div></div>
+      <div class="post-b">
+        <p>A student at Northern Bukidnon State College who loves building things for the web.
+        Hello! I am a motivated and hardworking student who is eager to learn new things and improve my skills. My goal is to finish my studies, achieve my dreams, and build a successful future. I am motivated by my family, my personal goals, and my desire to become a better version of myself. I believe that with patience, determination, and hard work, I can overcome challenges and achieve everything I aspire to. I want to continue growing, gain more knowledge and experience, and make my family proud.</p>
+      </div>
+      <div class="post-a"><button class="like"><span class="i">👍</span> Like</button><a href="contact.html"><span class="i">💬</span> Comment</a><button class="share"><span class="i">↗️</span> Share</button></div>
+      <div style="height:6px"></div>
+    </article>
+
+    <!-- Education -->
+    <article class="card" id="education">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>Education · Public</small></div></div>
+      <div class="post-b">
+        <h3>🎓 Educational Background</h3>
+        <ul class="bul">
+          <li><b>College:</b> Northern Bukidnon State College (Course / Year)</li>
+          <li><b>Senior High:</b> Alae National High School (STEM)</li>
+          <li><b>Junior High:</b>  Alae National High School </li>
+          <li><b>Elementary:</b> Alae Central Elementary School </li>
+        </ul>
+      </div>
+      <div class="post-a"><button class="like"><span class="i">👍</span> Like</button><a href="contact.html"><span class="i">💬</span> Comment</a><button class="share"><span class="i">↗️</span> Share</button></div>
+      <div style="height:6px"></div>
+    </article>
+
+    <!-- Skills -->
+    <article class="card" id="skills">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>Skills · Public</small></div></div>
+      <div class="post-b">
+        <h3>💻 My Skills</h3>
+        <div class="bar"><small><span>HTML</span><span>85%</span></small><div><i style="width:85%"></i></div></div>
+        <div class="bar"><small><span>CSS</span><span>75%</span></small><div><i style="width:75%"></i></div></div>
+        <div class="bar"><small><span>JavaScript</span><span>60%</span></small><div><i style="width:60%"></i></div></div>
+       
+      <div class="post-a"><button class="like"><span class="i">👍</span> Like</button><a href="contact.html"><span class="i">💬</span> Comment</a><button class="share"><span class="i">↗️</span> Share</button></div>
+      <div style="height:6px"></div>
+    </article>
+
+    <!-- Awards -->
+    <article class="card" id="awards">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>Achievements · Public</small></div></div>
+      <div class="post-b">
+        <h3>🏆 Awards &amp; Achievements</h3>
+        <ul class="bul">
+          <li>With Honors (Elementary)</li>
+          <li>Best in Middle Blocker (Volleyball)</li>
+        </ul>
+      </div>
+      <div class="post-a"><button class="like"><span class="i">👍</span> Like</button><a href="contact.html"><span class="i">💬</span> Comment</a><button class="share"><span class="i">↗️</span> Share</button></div>
+      <div style="height:6px"></div>
+    </article>
+
+    <!-- Hobbies -->
+    <article class="card" id="hobbies">
+      <div class="post-h"><div class="av js-ini"></div><div><b class="js-name"></b><small>Hobbies · Public</small></div></div>
+      <div class="post-b">
+        <h3>🎯 Hobbies</h3>
+        <div class="tags">
+          <span><em>🏓</em> Pickleball</span><span><em>🎵</em> Music</span><span><em>📚</em> Reading</span>
+          <span><em>🏐</em> Volleyball</span><span><em>📷</em> Photography</span><span><em>🍳</em> Cooking</span>
+        </div>
+      </div>
+      <div class="post-a"><button class="like"><span class="i">👍</span> Like</button><a href="contact.html"><span class="i">💬</span> Comment</a><button class="share"><span class="i">↗️</span> Share</button></div>
+      <div style="height:6px"></div>
+    </article>
+
+  </main>
+
+  <aside id="rightbar"></aside>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
